@@ -1,0 +1,36 @@
+# Keil MDK build output
+Project/Objects/
+Project/Listings/
+Project/*.uvguix.*
+Project/*.uvoptx
+Project/*.dep
+Project/*.bak
+Project/*.log
+Project/JLinkLog.txt
+Project/JLinkSettings.ini
+
+# Generated binaries and reports
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sct
+*.htm
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.user
+*.suo
+*.tmp
+*~
+
+# Host-side test executable
+tests/test_dijkstra.exe
